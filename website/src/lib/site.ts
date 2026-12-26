@@ -12,10 +12,10 @@ export const site = {
   author: {
     name: "Max McCutcheon",
     handle: "maxmccutcheon59",
-    role: "CS student, James Madison University",
+    role: "Founder, Eidran",
     email: "MaxMcCutcheon1@outlook.com",
     github: "https://github.com/maxmccutcheon59",
-    bio: "CS student at James Madison University. I wrote Spindle to understand a storage engine end to end: the fsync policy, the SSTable format, compaction, and what survives a crash.",
+    bio: "Founder of Eidran. I wrote Spindle to understand a storage engine end to end: the fsync policy, the SSTable format, compaction, and what survives a crash.",
   },
   keywords: [
     "Spindle",

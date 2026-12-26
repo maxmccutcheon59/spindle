@@ -14,7 +14,7 @@ Email **maxmccutcheon59@gmail.com** with:
 - Description of the issue and impact
 - Steps to reproduce (PoC if available)
 
-You should receive an acknowledgement within a few days. This is a student-maintained project; response times may vary.
+You should receive an acknowledgement within a few days. This is a small project; response times may vary.
 
 ## Scope notes
 

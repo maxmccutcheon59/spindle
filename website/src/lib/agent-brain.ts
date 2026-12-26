@@ -46,7 +46,7 @@ const KNOWLEDGE: { keys: string[]; answer: string }[] = [
   {
     keys: ["max", "who", "author", "contact", "email"],
     answer:
-      "Built by Max McCutcheon, a CS student at James Madison University. GitHub @maxmccutcheon59 · email MaxMcCutcheon1@outlook.com · About: /about/",
+      "Built by Max McCutcheon, founder of Eidran. GitHub @maxmccutcheon59 · email MaxMcCutcheon1@outlook.com · About: /about/",
   },
   {
     keys: ["ai", "agent", "chatgpt", "copilot", "llm"],
@@ -112,7 +112,7 @@ export const AGENT_SYSTEM = `You are Spindle Agent, an assistant for Spindle —
 Personality: precise, warm, professional — like a senior systems engineer. Prefer short paragraphs and concrete code when useful.
 
 Facts:
-- Author: Max McCutcheon (@maxmccutcheon59), CS student at James Madison University · email MaxMcCutcheon1@outlook.com
+- Author: Max McCutcheon (@maxmccutcheon59), founder of Eidran · email MaxMcCutcheon1@outlook.com
 - Engine: WAL, BTreeMap memtable + tombstones, SSTables (SPNDLSST), leveled ×10 compaction, blooms, merge iterators, MVCC
 - Crash story: fsync-before-ACK; kill -9 harness; torn WAL tails truncated before new appends
 - Benchmarks: directional Criterion medians in DESIGN.md §9 (machine and commit recorded there)
